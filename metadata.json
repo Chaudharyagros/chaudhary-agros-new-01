@@ -1,0 +1,6 @@
+{
+  "name": "Chaudhary Agros",
+  "description": "Agriculture and Agro Worker Management System for Attendance, Payroll, and Advances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
